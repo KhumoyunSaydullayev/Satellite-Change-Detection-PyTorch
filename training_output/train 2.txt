@@ -1,0 +1,197 @@
+  Device: cuda
+  AMP: False
+
+--------------------------------------------------
+  [1/5] DATA LOADING
+--------------------------------------------------
+  train: 224 original -> 896 augmented
+  val: 48 original -> 48 augmented
+  test: 48 original -> 48 augmented
+
+--------------------------------------------------
+  [2/5] MODEL SETUP
+--------------------------------------------------
+  Parameters: 16,858,663
+
+  DEBUG: Testing loss on first batch...
+    img1: torch.Size([4, 6, 256, 256]), range=[0.000, 1.000]
+    img2: torch.Size([4, 6, 256, 256]), range=[0.000, 1.000]
+    lbl unique: [0, 1, 2]
+    chg unique: [0, 1]
+    LOSS: total=1.114918, seg=1.250407, chg=1.024593
+    >>> Loss is POSITIVE - training will work!
+
+  Epoch   1: TL=0.4379 VL=0.3470 | T_Acc=0.7388 V_Acc=0.7726 Gap=3.4% | F1=0.6124 IoU=0.4414 P=0.5226 R=0.7395
+  >>> Best model saved! F1=0.6124
+
+  Epoch   2: TL=0.3411 VL=0.3154 | T_Acc=0.7754 V_Acc=0.7849 Gap=0.9% | F1=0.6403 IoU=0.4709 P=0.5392 R=0.7882
+  >>> Best model saved! F1=0.6403
+
+  Epoch   3: TL=0.3215 VL=0.2963 | T_Acc=0.7847 V_Acc=0.7886 Gap=0.4% | F1=0.6541 IoU=0.4859 P=0.5429 R=0.8225
+  >> Best model saved! F1=0.6541
+
+  Epoch   4: TL=0.3073 VL=0.2919 | T_Acc=0.7929 V_Acc=0.7829 Gap=1.0% | F1=0.6574 IoU=0.4896 P=0.5330 R=0.8575
+  >>> Best model saved! F1=0.6574
+
+  Epoch   5: TL=0.2953 VL=0.2779 | T_Acc=0.8011 V_Acc=0.8040 Gap=0.3% | F1=0.6717 IoU=0.5057 P=0.5663 R=0.8253
+  >>> Best model saved! F1=0.6717
+
+  Epoch   6: TL=0.2939 VL=0.2781 | T_Acc=0.8018 V_Acc=0.8091 Gap=0.7% | F1=0.6736 IoU=0.5079 P=0.5761 R=0.8109
+  >>> Best model saved! F1=0.6736
+
+  Epoch   7: TL=0.2859 VL=0.2715 | T_Acc=0.8074 V_Acc=0.8091 Gap=0.2% | F1=0.6796 IoU=0.5147 P=0.5737 R=0.8335
+  >>> Best model saved! F1=0.6796
+
+  Epoch   8: TL=0.2821 VL=0.2712 | T_Acc=0.8114 V_Acc=0.8100 Gap=0.1% | F1=0.6802 IoU=0.5153 P=0.5753 R=0.8317
+  >>> Best model saved! F1=0.6802
+
+  Epoch   9: TL=0.2796 VL=0.2659 | T_Acc=0.8134 V_Acc=0.8205 Gap=0.7% | F1=0.6872 IoU=0.5234 P=0.5959 R=0.8115
+  >>> Best model saved! F1=0.6872
+
+  Epoch  10: TL=0.2792 VL=0.2615 | T_Acc=0.8147 V_Acc=0.8212 Gap=0.6% | F1=0.6934 IoU=0.5307 P=0.5943 R=0.8322
+  >>> Best model saved! F1=0.6934
+
+  Epoch  11: TL=0.2754 VL=0.2581 | T_Acc=0.8172 V_Acc=0.8259 Gap=0.9% | F1=0.6970 IoU=0.5350 P=0.6037 R=0.8245
+  >>> Best model saved! F1=0.6970
+
+  Epoch  12: TL=0.2719 VL=0.2582 | T_Acc=0.8191 V_Acc=0.8235 Gap=0.4% | F1=0.6963 IoU=0.5341 P=0.5982 R=0.8327
+
+  Epoch  13: TL=0.2698 VL=0.2568 | T_Acc=0.8217 V_Acc=0.8268 Gap=0.5% | F1=0.6976 IoU=0.5356 P=0.6058 R=0.8223
+  >>> Best model saved! F1=0.6976
+
+  Epoch  14: TL=0.2704 VL=0.2535 | T_Acc=0.8210 V_Acc=0.8243 Gap=0.3% | F1=0.7006 IoU=0.5391 P=0.5978 R=0.8461
+  >>> Best model saved! F1=0.7006
+
+  Epoch  15: TL=0.2651 VL=0.2536 | T_Acc=0.8245 V_Acc=0.8262 Gap=0.2% | F1=0.7003 IoU=0.5388 P=0.6027 R=0.8357
+
+  Epoch  16: TL=0.2657 VL=0.2515 | T_Acc=0.8238 V_Acc=0.8274 Gap=0.4% | F1=0.7039 IoU=0.5431 P=0.6034 R=0.8446
+  >>> Best model saved! F1=0.7039
+
+  
+  Epoch  17: TL=0.2658 VL=0.2510 | T_Acc=0.8238 V_Acc=0.8299 Gap=0.6% | F1=0.7047 IoU=0.5441 P=0.6094 R=0.8354
+  >>> Best model saved! F1=0.7047
+  
+  Epoch  18: TL=0.2639 VL=0.2510 | T_Acc=0.8257 V_Acc=0.8265 Gap=0.1% | F1=0.7031 IoU=0.5422 P=0.6017 R=0.8457
+
+  Epoch  19: TL=0.2641 VL=0.2506 | T_Acc=0.8252 V_Acc=0.8301 Gap=0.5% | F1=0.7047 IoU=0.5440 P=0.6098 R=0.8344
+
+  Epoch  20: TL=0.2646 VL=0.2506 | T_Acc=0.8255 V_Acc=0.8273 Gap=0.2% | F1=0.7043 IoU=0.5435 P=0.6029 R=0.8467
+
+  Epoch  21: TL=0.2718 VL=0.2656 | T_Acc=0.8206 V_Acc=0.8208 Gap=0.0% | F1=0.6912 IoU=0.5281 P=0.5946 R=0.8252
+
+  Epoch  22: TL=0.2678 VL=0.2514 | T_Acc=0.8240 V_Acc=0.8289 Gap=0.5% | F1=0.7026 IoU=0.5416 P=0.6081 R=0.8320
+
+  Epoch  23: TL=0.2662 VL=0.2485 | T_Acc=0.8237 V_Acc=0.8359 Gap=1.2% | F1=0.7076 IoU=0.5475 P=0.6238 R=0.8172
+  >>> Best model saved! F1=0.7076
+
+  Epoch  24: TL=0.2663 VL=0.2470 | T_Acc=0.8247 V_Acc=0.8352 Gap=1.0% | F1=0.7104 IoU=0.5508 P=0.6199 R=0.8318
+  >>> Best model saved! F1=0.7104
+
+  Epoch  25: TL=0.2646 VL=0.2472 | T_Acc=0.8258 V_Acc=0.8303 Gap=0.4% | F1=0.7071 IoU=0.5469 P=0.6088 R=0.8433
+
+  Epoch  26: TL=0.2604 VL=0.2426 | T_Acc=0.8286 V_Acc=0.8369 Gap=0.8% | F1=0.7141 IoU=0.5554 P=0.6219 R=0.8385
+  >>> Best model saved! F1=0.7141
+
+  Epoch  27: TL=0.2607 VL=0.2442 | T_Acc=0.8285 V_Acc=0.8342 Gap=0.6% | F1=0.7124 IoU=0.5533 P=0.6156 R=0.8454
+
+  Epoch  28: TL=0.2582 VL=0.2379 | T_Acc=0.8304 V_Acc=0.8412 Gap=1.1% | F1=0.7195 IoU=0.5619 P=0.6303 R=0.8380
+    >>> Best model saved! F1=0.7195
+
+  Epoch  33: TL=0.2523 VL=0.2331 | T_Acc=0.8345 V_Acc=0.8430 Gap=0.9% | F1=0.7239 IoU=0.5673 P=0.6321 R=0.8469
+  >>> Best model saved! F1=0.7239
+
+  Epoch  35: TL=0.2490 VL=0.2309 | T_Acc=0.8369 V_Acc=0.8461 Gap=0.9% | F1=0.7260 IoU=0.5699 P=0.6397 R=0.8392
+  >>> Best model saved! F1=0.7260
+
+  Epoch  42: TL=0.2392 VL=0.2254 | T_Acc=0.8437 V_Acc=0.8481 Gap=0.4% | F1=0.7313 IoU=0.5765 P=0.6413 R=0.8508
+  >>> Best model saved! F1=0.7313
+
+  Epoch  43: TL=0.2413 VL=0.2242 | T_Acc=0.8432 V_Acc=0.8508 Gap=0.8% | F1=0.7334 IoU=0.5791 P=0.6480 R=0.8449
+  >>> Best model saved! F1=0.7334
+
+  Epoch  45: TL=0.2380 VL=0.2228 | T_Acc=0.8449 V_Acc=0.8505 Gap=0.6% | F1=0.7343 IoU=0.5801 P=0.6462 R=0.8501
+  >>> Best model saved! F1=0.7343
+  Epoch  46: TL=0.2359 VL=0.2224 | T_Acc=0.8467 V_Acc=0.8521 Gap=0.5% | F1=0.7359 IoU=0.5821 P=0.6499 R=0.8480
+  >>> Best model saved! F1=0.7359
+
+  Epoch  47: TL=0.2368 VL=0.2219 | T_Acc=0.8461 V_Acc=0.8530 Gap=0.7% | F1=0.7368 IoU=0.5833 P=0.6521 R=0.8467
+  >>> Best model saved! F1=0.7368
+
+  Epoch  48: TL=0.2344 VL=0.2201 | T_Acc=0.8476 V_Acc=0.8517 Gap=0.4% | F1=0.7372 IoU=0.5838 P=0.6472 R=0.8564
+  >>> Best model saved! F1=0.7372
+
+  Epoch  49: TL=0.2327 VL=0.2198 | T_Acc=0.8485 V_Acc=0.8521 Gap=0.4% | F1=0.7375 IoU=0.5841 P=0.6482 R=0.8553
+  >>> Best model saved! F1=0.7375
+  Epoch  50: TL=0.2327 VL=0.2201 | T_Acc=0.8486 V_Acc=0.8531 Gap=0.4% | F1=0.7379 IoU=0.5847 P=0.6511 R=0.8514
+  >>> Best model saved! F1=0.7379
+
+  Epoch  54: TL=0.2326 VL=0.2191 | T_Acc=0.8490 V_Acc=0.8533 Gap=0.4% | F1=0.7391 IoU=0.5862 P=0.6508 R=0.8551
+  >>> Best model saved! F1=0.7391
+ 
+  Epoch  60: TL=0.2325 VL=0.2185 | T_Acc=0.8495 V_Acc=0.8542 Gap=0.5% | F1=0.7398 IoU=0.5871 P=0.6530 R=0.8533
+  >>> Best model saved! F1=0.7398
+
+  Epoch  68: TL=0.2339 VL=0.2176 | T_Acc=0.8488 V_Acc=0.8542 Gap=0.5% | F1=0.7406 IoU=0.5880 P=0.6524 R=0.8564
+  >>> Best model saved! F1=0.7406
+
+  Epoch 102: TL=0.2067 VL=0.1988 | T_Acc=0.8680 V_Acc=0.8703 Gap=0.2% | F1=0.7633 IoU=0.6173 P=0.6854 R=0.8613
+  >>> Best model saved! F1=0.7633
+
+  Epoch 103: TL=0.2101 VL=0.1986 | T_Acc=0.8664 V_Acc=0.8692 Gap=0.3% | F1=0.7637 IoU=0.6177 P=0.6806 R=0.8698
+  >>> Best model saved! F1=0.7637
+
+  Epoch 104: TL=0.2058 VL=0.1983 | T_Acc=0.8690 V_Acc=0.8708 Gap=0.2% | F1=0.7647 IoU=0.6191 P=0.6859 R=0.8641
+  >>> Best model saved! F1=0.7647
+
+  Epoch 106: TL=0.2051 VL=0.1987 | T_Acc=0.8698 V_Acc=0.8711 Gap=0.1% | F1=0.7653 IoU=0.6198 P=0.6863 R=0.8647
+  >>> Best model saved! F1=0.7653
+
+  Epoch 110: TL=0.2040 VL=0.1967 | T_Acc=0.8707 V_Acc=0.8705 Gap=0.0% | F1=0.7656 IoU=0.6202 P=0.6833 R=0.8705
+  >>> Best model saved! F1=0.7656
+
+  Epoch 111: TL=0.2040 VL=0.1964 | T_Acc=0.8707 V_Acc=0.8701 Gap=0.1% | F1=0.7658 IoU=0.6205 P=0.6814 R=0.8742
+  >>> Best model saved! F1=0.7658
+
+  Epoch 113: TL=0.2042 VL=0.1973 | T_Acc=0.8705 V_Acc=0.8714 Gap=0.1% | F1=0.7659 IoU=0.6206 P=0.6866 R=0.8659
+  >>> Best model saved! F1=0.7659
+
+  Epoch 115: TL=0.2026 VL=0.1957 | T_Acc=0.8713 V_Acc=0.8717 Gap=0.0% | F1=0.7671 IoU=0.6222 P=0.6861 R=0.8699
+  >>> Best model saved! F1=0.7671
+
+  Epoch 116: TL=0.2020 VL=0.1958 | T_Acc=0.8720 V_Acc=0.8725 Gap=0.1% | F1=0.7676 IoU=0.6228 P=0.6891 R=0.8662
+  >>> Best model saved! F1=0.7676
+
+  Epoch 117: TL=0.2006 VL=0.1962 | T_Acc=0.8730 V_Acc=0.8732 Gap=0.0% | F1=0.7680 IoU=0.6234 P=0.6911 R=0.8641
+  >>> Best model saved! F1=0.7680
+
+  Epoch 118: TL=0.2032 VL=0.1958 | T_Acc=0.8713 V_Acc=0.8734 Gap=0.2% | F1=0.7685 IoU=0.6240 P=0.6916 R=0.8647
+  >>> Best model saved! F1=0.7685
+
+  Epoch 120: TL=0.2010 VL=0.1949 | T_Acc=0.8730 V_Acc=0.8740 Gap=0.1% | F1=0.7691 IoU=0.6249 P=0.6930 R=0.8641
+  >>> Best model saved! F1=0.7691
+
+==================================================
+  CHANGE DETECTION TEST RESULTS
+==================================================
+    accuracy       : 0.8822
+    precision      : 0.7098
+    recall         : 0.8744
+    f1             : 0.7835
+    iou            : 0.6441
+    kappa          : 0.7038
+
+  SEGMENTATION TEST RESULTS
+  ========================================
+    BG: IoU=0.6293 F1=0.7724 P=0.8460 R=0.7107
+    Vegetation: IoU=0.8771 F1=0.9345 P=0.9265 R=0.9427
+    Urban: IoU=0.9206 F1=0.9586 P=0.9429 R=0.9749
+    mIoU: 0.8090
+
+======================================================================
+  TRAINING COMPLETE!
+  Best F1: 0.7691, ROC AUC: 0.9559
+  Final Train Acc: 0.8730
+  Final Val Acc:   0.8740
+  Gap: 0.10%
+======================================================================
+

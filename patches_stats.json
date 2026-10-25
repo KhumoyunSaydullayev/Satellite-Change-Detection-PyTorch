@@ -1,0 +1,8 @@
+{
+  "mode": "composite",
+  "patch_size": 256,
+  "overlap": 128,
+  "patches_2020_raw": 320,
+  "patches_2024_raw": 320,
+  "valid_pairs": 320
+}

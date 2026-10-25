@@ -1,0 +1,15 @@
+*.pth
+*.pt
+*.tif
+*.tiff
+2020/
+2024/
+test_input/
+checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+.vscode/
+.DS_Store
