@@ -72,6 +72,6 @@ Ushbu loyiha **PyTorch** muhitida yaratilgan, sun'iy yo'ldosh tasvirlaridagi o'z
 ---
 
 ## 👨‍💻 Author
-**Humoyun Saydullayev**  
+**Khumoyun Saydullayev**  
 Master's Degree Research - KIUT  
 GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
