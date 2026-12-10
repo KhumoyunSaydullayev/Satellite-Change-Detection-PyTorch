@@ -49,7 +49,7 @@ Ushbu loyiha **PyTorch** muhitida yaratilgan, sun'iy yo'ldosh tasvirlaridagi o'z
 
 1. Clone repository:
    ```bash
-   git clone https://github.com/HumoyunSaydullayev/Satellite-Change-Detection-PyTorch.git
+   git clone https://github.com/KhumoyunSaydullayev/Satellite-Change-Detection-PyTorch.git
    cd Satellite-Change-Detection-PyTorch
    ```
 2. Install requirements:
@@ -74,4 +74,4 @@ Ushbu loyiha **PyTorch** muhitida yaratilgan, sun'iy yo'ldosh tasvirlaridagi o'z
 ## 👨‍💻 Author
 **Khumoyun Saydullayev**  
 Master's Degree Research - KIUT  
-GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
+GitHub: [@KhumoyunSaydullayev](https://github.com/KhumoyunSaydullayev)
